@@ -1,0 +1,7 @@
+To run the File You need to install jupyter Notebook 
+then install all the packages of jupyter notebook espacially the matplotlib and scipy by writting pip install matplotlib and pip install scipy in cmd window
+then open command window and write jupyter notebook it will open the window 
+choose the Assig-2-ML file and open it 
+Now you need to run the first portion of Code to see the Additive Linear Model
+and then run the second portion to see the results of Kernel Model.
+
